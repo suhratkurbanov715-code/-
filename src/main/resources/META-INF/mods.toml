@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="shadowarsenal"
+version="1.2.0"
+displayName="Shadow Arsenal"
+description='''
+Истинно 3D оружие в стиле Shadow Fight 2 для Forge 1.20.1:
+кусаригама с крюком-кошкой и синергией с элитрами, пластиночный меч (Composite Sword),
+веера-бумеранги с авто-переносом в левую руку, катана с иайдзюцу и осмотр на G от 1-го и 3-го лица.
+'''
+
+[[dependencies.shadowarsenal]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.shadowarsenal]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

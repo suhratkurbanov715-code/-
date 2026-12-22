@@ -1,0 +1,5 @@
+{
+  "loader": "forge:obj",
+  "model": "shadowarsenal:models/obj/composite_sword.obj",
+  "flip_v": true
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  N",
+    " C ",
+    "B  "
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "C": { "item": "minecraft:chain" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": {
+    "item": "shadowarsenal:composite_sword"
+  }
+}
