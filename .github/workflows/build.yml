@@ -20,8 +20,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Install Gradle 8.1.1
+        run: |
+          curl -L --fail --retry 3 -o /tmp/gradle.zip https://services.gradle.org/distributions/gradle-8.1.1-bin.zip
+          unzip -q /tmp/gradle.zip -d /tmp
+
       - name: Build mod
-        run: ./gradlew build --no-daemon
+        run: /tmp/gradle-8.1.1/bin/gradle build --no-daemon
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
